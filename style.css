@@ -5207,8 +5207,19 @@ blockquote {
   min-height: calc(100vh - 60px);
   padding-top: 100px;
   padding-bottom: 100px;
+  background-color: #000;
   color: #fff;
   text-align: left;
+}
+
+.contact-content h1,
+.contact-content p,
+.contact-form label {
+  color: #fff;
+}
+
+.contact-content a {
+  color: #d3ff33;
 }
 
 .contact-content {
@@ -5230,6 +5241,8 @@ blockquote {
   box-sizing: border-box;
   min-height: 46px;
   margin-top: .5rem;
+  color: #222;
+  background-color: #fff;
   border-radius: 4px;
   font: inherit;
 }
