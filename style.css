@@ -5202,3 +5202,51 @@ blockquote {
   width: 100%;
   max-width: 80rem;
 }
+
+.contact-section {
+  min-height: calc(100vh - 60px);
+  padding-top: 100px;
+  padding-bottom: 100px;
+  color: #fff;
+  text-align: left;
+}
+
+.contact-content {
+  width: 100%;
+  max-width: 44rem;
+  margin: 0 auto;
+}
+
+.contact-intro {
+  margin-bottom: 2rem;
+}
+
+.contact-form label {
+  margin-top: 1.25rem;
+  font-family: Inter, sans-serif;
+}
+
+.contact-form .w-input {
+  box-sizing: border-box;
+  min-height: 46px;
+  margin-top: .5rem;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.contact-form textarea.w-input {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.contact-form .button {
+  border: 0;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 767px) {
+  .contact-section {
+    padding-top: 80px;
+    padding-bottom: 60px;
+  }
+}
