@@ -141,13 +141,7 @@ a:hover {
 }
 
 .home-hero-content {
-  padding: 0 32px;
-}
-
-.home-hero-caption {
-  margin: 12px 0 32px;
-  color: var(--muted);
-  font-size: 12px;
+  padding: 16px 32px 0;
 }
 
 .eyebrow {
@@ -236,6 +230,27 @@ a:hover {
   font-weight: 600;
   letter-spacing: -.035em;
   line-height: 1.2;
+}
+
+.home-main > .content-section > .eyebrow {
+  font-size: 15px;
+  letter-spacing: .14em;
+}
+
+.home-main > .content-section > .section-heading {
+  font-size: clamp(24px, 2.6vw, 34px);
+}
+
+.site-main--practice > .eyebrow,
+.site-main--projects > .eyebrow,
+.site-main--projects > .content-section > .eyebrow {
+  font-size: 15px;
+  letter-spacing: .14em;
+}
+
+.site-main--practice > .content-section > .section-heading,
+.site-main--projects > .content-section > .section-heading {
+  font-size: clamp(24px, 2.6vw, 34px);
 }
 
 .section-copy {
@@ -399,6 +414,12 @@ a:hover {
   font-weight: 600;
 }
 
+.archive-project-link {
+  margin: -8px 0 18px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
 .archive-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 12px;
@@ -426,7 +447,27 @@ a:hover {
   object-fit: cover;
 }
 
+.archive-video-item {
+  grid-column: span 2;
+}
+
+.archive-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  background: #000;
+  object-fit: contain;
+}
+
+.archive-video-credit {
+  display: block;
+  padding: 10px 12px 12px;
+  color: #c3c6c8;
+  font-size: 13px;
+}
+
 .archive-caption {
+  display: none;
   padding: 10px 12px 12px;
   color: #c3c6c8;
   font-size: 13px;
@@ -614,7 +655,7 @@ a:hover {
   }
 
   .home-hero-content {
-    padding: 0 20px;
+    padding: 16px 20px 0;
   }
 
   .content-section {
