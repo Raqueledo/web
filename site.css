@@ -235,7 +235,7 @@ a:hover {
 .section-heading {
   margin: 0 0 26px;
   color: var(--ink);
-  font-size: clamp(29px, 4.6vw, 58px);
+  font-size: clamp(26px, 4vw, 50px);
   font-weight: 400;
   letter-spacing: -.055em;
   line-height: .96;
@@ -247,7 +247,7 @@ a:hover {
 }
 
 .home-main > .content-section > .section-heading {
-  font-size: clamp(29px, 4.6vw, 58px);
+  font-size: clamp(26px, 4vw, 50px);
 }
 
 .site-main--practice > .eyebrow,
@@ -259,7 +259,7 @@ a:hover {
 
 .site-main--practice > .content-section > .section-heading,
 .site-main--projects > .content-section > .section-heading {
-  font-size: clamp(29px, 4.6vw, 58px);
+  font-size: clamp(26px, 4vw, 50px);
 }
 
 .section-copy {
