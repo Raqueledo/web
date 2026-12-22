@@ -250,9 +250,13 @@ a:hover {
   font-size: clamp(26px, 4vw, 50px);
 }
 
-.site-main--practice > .eyebrow,
-.site-main--projects > .content-section > .eyebrow {
+.site-main--practice > .eyebrow {
   font-size: clamp(32px, 3.2vw, 48px);
+  letter-spacing: .15em;
+}
+
+.site-main--projects > .content-section > .eyebrow {
+  font-size: clamp(16px, 1.6vw, 24px);
   letter-spacing: .15em;
 }
 
