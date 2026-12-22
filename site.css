@@ -253,7 +253,7 @@ a:hover {
 .site-main--practice > .eyebrow,
 .site-main--projects > .eyebrow,
 .site-main--projects > .content-section > .eyebrow {
-  font-size: 16px;
+  font-size: clamp(32px, 3.2vw, 48px);
   letter-spacing: .15em;
 }
 
